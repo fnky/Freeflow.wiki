@@ -1,1 +1,1 @@
-Welcome to the Freeflow wiki!
+This wiki describes the Freeflow project and its features.
