@@ -7,9 +7,9 @@ Freeflow allows your to extend its functionality using scripts. These scripts ar
 The API takes the idea of jQuery for selecting and manipulating documents and objects.
 
 - Tag-like selectors (e.g. `object`) selects types of objects.
-- ID-like selectors (#) selects the IDs of objects.
-- Class-like selectors (.) selects the group of objects.
-- Attribute-selectors ([name*="my title"]) selects objects that meets the condition of the selector.
+- ID-like selectors (`#`) selects the IDs of objects.
+- ~~Class-like selectors (`.`) selects the group of objects.~~
+- Attribute-selectors (`[name*="my title"]`) selects objects that meets the condition of the selector.
 
 ```javascript
 // Remove all objects of type object
