@@ -42,3 +42,15 @@ Documents can be exported to a range of formats
 - EPS
 - JPEG
 - TIFF
+
+## Plug-Ins
+
+Extend Freeflow's functionality with plugins and extend your toolbelt. Be able to manipulate documents to increase your productivity. It's easy for developers that are used to JavaScript to dive right into scripting for Freeflow.
+
+[Read more about the JavaScript API here](//github.com/fnky/Freeflow/wiki/Plugin-API/)
+
+## Actions / Tasks
+
+Actions/Tasks makes it easy to combine a bulk of actions together in one task. This eases the procedure and takes less time to achieve your goal.
+
+To be continued...
