@@ -4,7 +4,7 @@ Freeflow allows your to extend its functionality using scripts. These scripts ar
 
 ## Document Manipulation
 
-The API takes the idea of jQuery for selecting and manipulating documents and objects.
+With the notion of DOM manipulation and a well-known jQuery-inspired API for selecting and manipulating documents and objects, it is trivial to make powerful plugins.
 
 - Tag-like selectors (e.g. `object`) selects types of objects.
 - ID-like selectors (`#`) selects the IDs of objects.
