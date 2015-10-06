@@ -53,4 +53,6 @@ Extend Freeflow's functionality with plugins and extend your toolbelt. Be able t
 
 Actions/Tasks makes it easy to combine a bulk of actions together in one task. This eases the procedure and takes less time to achieve your goal.
 
-To be continued...
+## Git Support
+
+With support for git, version control makes it possible to keep track of changes and push to remote repositories.
