@@ -10,6 +10,10 @@ OS X Mavericks introduced a revision system for Document-based applications. Fre
 
 Nodes can have one or multiple parent nodes, one or multiple children of nodes or just be a single node by itself with no link.
 
+### Artboards
+
+Documents can feature multiple artboards.
+
 ### Linking
 
 Nodes can be linked together for form a tree structure. These links determines the relation of nodes. Link paths can have labels as well.
