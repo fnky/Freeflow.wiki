@@ -14,3 +14,13 @@ Toggle between showing and hiding the grid. The grid color and size can be chang
 > `⌘D` (Command + D)
 
 Duplicates selected objects with their styles.
+
+### Create Nodes
+> `⌘R` (Command + R)
+
+Create a new node on in the current document.
+
+### Create Children Nodes
+> `⌘⌥R` (Command + Option + R)
+
+Creates a new child node for the current selected node.
