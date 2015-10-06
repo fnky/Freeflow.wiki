@@ -24,3 +24,20 @@ Create a new node on in the current document.
 > `⌘⌥R` (Command + Option + R)
 
 Creates a new child node for the current selected node.
+
+### Create Artboard
+> `⌘A` (Command + A)
+
+Create a new artboard.
+
+### Switch Between Artboards
+> `⌘[0-9]` (Command + [0-9])
+> `⌘⌥→` (Command + Right Arrow)
+> `⌘⌥←` (Command + Left Arrow)
+
+Switch between artboards.
+
+### Artboard Overview
+> `⌘⌥A` (Command + A)
+
+Show overview of artboards.
